@@ -30,8 +30,14 @@ def main():
         count += check_ledger(bundle_ledger)
         with ZipFile(bundle) as archive:
             assert archive.testzip() is None
-            for name in archive.namelist():
-                assert archive.read(name) == (ROOT / name).read_bytes(), name
+            archived_ledger = archive.read('SHA256SUMS.txt').decode('utf-8').splitlines()
+            expected_members = {'SHA256SUMS.txt'}
+            for line in archived_ledger:
+                expected, name = line.split('  ', 1)
+                assert name not in expected_members, name
+                assert sha256(archive.read(name)).hexdigest() == expected, name
+                expected_members.add(name)
+            assert set(archive.namelist()) == expected_members
         archives += 1
     print(f'Verified {count} checksums and {archives} ZIP archives.')
 

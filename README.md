@@ -1,6 +1,6 @@
 # Never-ψ-ontic models for single-system quantum measurements
 
-[![Exact diagnostic passed](.github/badges/diagnostic.svg)](verification/README.md) [![Partial Lean verification passed](.github/badges/lean.svg)](formalization/README.md) [![PDF build passed](.github/badges/pdf.svg)](paper/BUILD.md) [![Repository verification](https://github.com/DannyExperiments/never-psi-ontic-models/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/never-psi-ontic-models/actions/workflows/verify.yml)
+[![Exact diagnostic passed](.github/badges/diagnostic.svg)](verification/README.md) [![Partial Lean verification passed](.github/badges/lean.svg)](formalization/README.md) [![PDF build passed](.github/badges/pdf.svg)](paper/BUILD.md) [![Repository verification](https://github.com/DannyExperiments/never-psi-ontic-models/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/DannyExperiments/never-psi-ontic-models/actions/workflows/verify.yml) [![DOI 10.5281/zenodo.24760440](https://zenodo.org/badge/DOI/10.5281/zenodo.24760440.svg)](https://doi.org/10.5281/zenodo.24760440)
 
 Every pure-state preparation and projective measurement on a single quantum system of dimension **d ≥ 3** admits a never-ψ-ontic model. This answers Leifer’s never-ψ-ontic model problem, posed in *Quanta* **3** (2014), §14.2, question 4, and catalogued as PC-000309. The construction works in dimension two, for arbitrary POVMs, and on separable infinite-dimensional Hilbert spaces.
 
