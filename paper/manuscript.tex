@@ -18,7 +18,7 @@
 \newcommand{\var}{\mathrm{var}}
 
 \title[Never-\texorpdfstring{$\psi$}{psi}-ontic models]{Never-\texorpdfstring{$\psi$}{psi}-ontic models for single-system quantum measurements}
-\thanks{Version 1.0.0 draft. Zenodo has reserved \texttt{10.5281/zenodo.24760440} for this version.}
+\thanks{Version 1.0.0. DOI \href{https://doi.org/10.5281/zenodo.24760440}{\texttt{10.5281/zenodo.24760440}}.}
 
 \begin{document}
 
@@ -343,10 +343,15 @@ The proofs are analytic. The companion calculations check examples of the
 allocation. Lean 4.30 checks nine supporting statements, including the
 finite-outcome allocation, residual decay and atomic event argument.
 The operator bounds and the construction of the quantum model and its
-measurable kernels are proved here. Codex developed the construction and
-prepared the research artifacts. Claude Opus 5.5 independently reviewed the
-proof and proposed the one-measure-per-ray variant. Expert peer review and
-verification against the official Commons Lean statement remain pending.
+measurable kernels are proved here. Expert peer review and verification
+against the official Commons Lean statement remain pending.
+
+\paragraph{AI disclosure.}
+ChatGPT 6.2 Astra (OpenAI, via Codex) developed the construction and led
+release preparation. Claude 5.5 Opus (Anthropic) independently checked the
+proof and proposed the one-preparation-per-ray variant. Separate Codex
+agents assisted with drafting, audit, and Lean verification.
+DannyExperiments directed and curated the work.
 
 \bibliographystyle{amsplain}
 \bibliography{references}

@@ -1,17 +1,20 @@
 cff-version: 1.2.0
-message: "Use this provisional citation for the private draft. The version DOI is reserved."
+message: "If you use this research release, cite it using the metadata below."
 title: "Never-ψ-ontic models for single-system quantum measurements"
 type: software
 version: "1.0.0"
+date-released: 2026-12-03
+doi: "10.5281/zenodo.24760440"
+url: "https://doi.org/10.5281/zenodo.24760440"
 repository-code: "https://github.com/DannyExperiments/never-psi-ontic-models"
 authors:
   - name: "DannyExperiments"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24760440"
-    description: "Reserved DOI for version 1.0.0. Registration is pending publication."
+    description: "Version DOI for the version 1.0.0 archive."
 preferred-citation:
-  type: unpublished
+  type: article
   title: "Never-ψ-ontic models for single-system quantum measurements"
   authors:
     - name: "DannyExperiments"
