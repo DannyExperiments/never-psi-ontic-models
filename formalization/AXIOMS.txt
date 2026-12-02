@@ -1,0 +1,10 @@
+Lean (version 4.30.0, arm64-apple-darwin24.6.0, commit d024af099ca4bf2c86f649261ebf59565dc8c622, Release)
+'SharedEdge.commonCapacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEdge.allocateSharedEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEdge.normalizeAllocation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEdge.massConservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEdge.dyadicRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEdge.remainderConverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEdge.transferPositiveEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEdge.assignedProbabilityConverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEdge.neverExclusiveIncidentEvent' depends on axioms: [propext, Classical.choice, Quot.sound]

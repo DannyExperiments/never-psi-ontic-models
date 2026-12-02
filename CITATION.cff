@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Use this provisional citation for the private draft. The version DOI is reserved."
+title: "Never-ψ-ontic models for single-system quantum measurements"
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/DannyExperiments/never-psi-ontic-models"
+authors:
+  - name: "DannyExperiments"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24760440"
+    description: "Reserved DOI for version 1.0.0. Registration is pending publication."
+preferred-citation:
+  type: unpublished
+  title: "Never-ψ-ontic models for single-system quantum measurements"
+  authors:
+    - name: "DannyExperiments"
+  year: 2026
+  version: "1.0.0"
+  doi: "10.5281/zenodo.24760440"
+keywords:
+  - quantum foundations
+  - psi-ontology
+  - ontological models
+  - measurement contextuality
+  - prepare-and-measure models
+  - trace distance
+  - positive operator-valued measurements
+  - Physics Commons PC-000309

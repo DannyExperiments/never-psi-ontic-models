@@ -1,0 +1,354 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Never-psi-ontic models for single-system quantum measurements},pdfkeywords={PC-000309, ontological models, quantum foundations, Born rule}}
+\urlstyle{same}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+
+\newcommand{\HH}{\mathcal H}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\var}{\mathrm{var}}
+
+\title[Never-\texorpdfstring{$\psi$}{psi}-ontic models]{Never-\texorpdfstring{$\psi$}{psi}-ontic models for single-system quantum measurements}
+\thanks{Version 1.0.0 draft. Zenodo has reserved \texttt{10.5281/zenodo.24760440} for this version.}
+
+\begin{document}
+
+\begin{abstract}
+We answer Physics Commons problem PC-000309 affirmatively in every dimension
+\(d\geq 3\). For each \(d\geq 2\) we construct a standard Borel ontological
+model which reproduces the Born rule for all pure states and all finite-outcome
+measurements, and in which every ontic point has positive probability under
+preparations of two distinct pure states. The construction allocates common
+subprobabilities to edges of a countable tree of nearby rays. A measure-valued
+version covers arbitrary outcome spaces and separable infinite-dimensional
+Hilbert spaces.
+\end{abstract}
+
+\maketitle
+
+\section{The problem and its answer}
+
+Leifer asks whether a never-\(\psi\)-ontic model exists for the fragment
+consisting of all pure states and projective measurements on \(\mathbb C^d\)
+when \(d\geq 3\) \cite[Definition~13.1 and Section~14.2]{leifer2014}.
+Physics Commons records this as PC-000309 \cite{pc309}, with measurement
+contextuality permitted and a single system under consideration. The answer
+is yes for every such dimension.
+
+A model has a measurable ontic space \((\Lambda,\Sigma)\). Each pure
+density operator \(\rho\) has a nonempty family \(\Delta_\rho\) of
+probability measures on this space. For a finite measurement
+\(M=(M_1,\ldots,M_k)\) of positive operators summing to \(I\), a response
+\(\xi_M(i\mid\lambda)\) is measurable in \(\lambda\), and its values for
+fixed \(M,\lambda\) form a probability vector. The Born rule requires
+\[
+  \int_\Lambda \xi_M(i\mid\lambda)\,d\mu(\lambda)
+  =\tr(\rho M_i)
+  \qquad(\mu\in\Delta_\rho).
+\]
+The response can depend on the entire measurement \(M\). With Leifer's
+quantifiers, a model is sometimes \(\psi\)-ontic if for each pure
+\(\rho\) there are \(A\in\Sigma\) and \(\mu\in\Delta_\rho\) with
+\(\mu(A)>0\), while every preparation of every other pure state gives
+\(A\) measure zero. Never \(\psi\)-ontic is the negation of this condition.
+We obtain the stronger conclusion that every positive-probability event for
+every preparation has positive probability for a preparation of a different
+pure state. In fact each individual ontic point is shared by two pure states,
+as in the pointwise formulation of Ruebeck, Lillystone, and Emerson
+\cite[Definition~3]{ruebeck2020}.
+
+Earlier work includes the qubit model of Kochen and Specker discussed by
+Leifer \cite[Section~4.3]{leifer2014}, and a finite-dimensional model in
+which every nonorthogonal pair has overlap
+\cite[Section~2]{aaronson2013}. Pairwise overlap allows an individual
+preparation to retain a region exclusive to its state. Aaronson et al. also
+ask whether the underlying state can always fail to determine the pure
+quantum state uniquely \cite[Section~4]{aaronson2013}. For finite sets of
+measurements and for stabilizer subtheories, related constructions appear in
+\cite[Section~4.3]{ruebeck2020}. Lillystone and Emerson study the
+pointwise condition in the stabilizer setting under the name
+\emph{always-}\(\psi\)\emph{-epistemic} \cite[Definition~3 and Appendix~B]{lillystone2019}.
+The proof here constructs shared atoms for every pure state at once and
+reproduces the entire family of measurements.
+The theorem concerns single-system outcome probabilities. Preparation
+independence for multiple systems is an additional hypothesis in the
+Pusey--Barrett--Rudolph theorem \cite{pbr2012}.
+
+\begin{theorem}\label{thm:finite}
+For every \(d\geq 2\), all pure states on \(\mathbb C^d\) and all
+finite-outcome POVMs admit an ontological model on a standard Borel space.
+Each point of the space has positive mass under some preparation measure for
+each of exactly two distinct pure states. Every preparation measure is
+countably supported.
+\end{theorem}
+
+\begin{corollary}
+There is a never-\(\psi\)-ontic model for all pure states and all projective
+measurements in every dimension \(d\geq 3\), as required in PC-000309.
+\end{corollary}
+
+Indeed, every projective measurement specified by a family of mutually
+orthogonal nonzero projectors in finite dimension has finitely many outcomes.
+Arbitrary projection-valued measures are also covered by
+Theorem~\ref{thm:general} below.
+
+\section{The construction}
+
+Write \(p_\rho^M(i)=\tr(\rho M_i)\), and write
+\(D(\rho,\sigma)=\tfrac12\lVert\rho-\sigma\rVert_1\) for the trace
+distance.
+
+\begin{lemma}\label{lem:split}
+Fix pure states \(\rho,\sigma\) with \(D(\rho,\sigma)\leq w\), where
+\(w>0\). Suppose that for each \(M\) a vector \(R^M\) satisfies
+\(0\leq R_i^M\leq p_\rho^M(i)\) and \(\sum_iR_i^M=2w\). Then there
+are vectors \(a^M\) such that
+\[
+  0\leq a_i^M\leq \min\{R_i^M,p_\sigma^M(i)\},
+  \qquad \sum_i a_i^M=w
+\]
+for every \(M\).
+\end{lemma}
+
+\begin{proof}
+For \(c_i^M=\min\{R_i^M,p_\sigma^M(i)\}\) and
+\(C_M=\sum_i c_i^M\), we have
+\[
+\begin{aligned}
+  2w-C_M
+    &= \sum_i (R_i^M-p_\sigma^M(i))_+ \\
+    &\leq \sum_i (p_\rho^M(i)-p_\sigma^M(i))_+
+     \leq D(\rho,\sigma)
+     \leq w .
+\end{aligned}
+\]
+For the trace-distance inequality, the positive part \(B_+\) of
+\(B=\rho-\sigma\) satisfies
+\((\tr(BM_i))_+\leq\tr(B_+M_i)\). Summing gives
+\(\tr(B_+)=\lVert B\rVert_1/2\), since \(\tr B=0\).
+Thus \(C_M\geq w\), and \(a_i^M=w c_i^M/C_M\) has the required
+properties.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:finite}]
+Use the rooted tree of finite words in the positive integers, whose root
+is the empty word. A word \(v\) has children \(vn\) for \(n\geq 1\).
+Give the root a pure-state label \(\rho_\varnothing\) and initial residual
+\(R_\varnothing^M=p_{\rho_\varnothing}^M\). At each vertex \(v\) let
+\(r_v\) be its initial residual mass. At the root \(r_\varnothing=1\).
+An edge \(e=(v,vn)\) receives weight \(w_e=r_v2^{-n}\).
+As each child is formed, choose a fresh pure-state label \(\rho_{vn}\)
+within trace distance \(w_e\) of \(\rho_v\). When the first
+\(n-1\) children have been formed, the residual mass at \(v\) is
+\(r_v2^{-(n-1)}=2w_e\). Apply Lemma~\ref{lem:split} to this residual and
+\(p_{\rho_{vn}}^M\) to produce \(a_e^M\). Subtract \(a_e^M\) from the
+parent residual. Initialize the child residual to
+\(p_{\rho_{vn}}^M-a_e^M\) and set \(r_{vn}=1-w_e\).
+The residuals stay nonnegative and dominated by the corresponding Born
+probabilities. Since \(w_e\leq 1/2\), each vertex starts with positive
+residual mass.
+
+Process nonempty words by increasing sum of their entries, with any fixed
+order within each finite group. A parent and all preceding siblings come
+earlier, and every word has finitely many predecessors. Every open
+trace-distance neighborhood of a pure state in dimension at least two
+contains infinitely many pure states. For instance, if \(x\) is a unit
+vector on the ray and \(y\) is a perpendicular unit vector, the rays of
+\(\cos(t)x+\sin(t)y\) approach it as \(t\) decreases to zero. A fresh label
+therefore exists at every stage. If desired, fix a countable dense list of
+rays and take its first unused eligible entry at each stage.
+
+For each edge \(e\), the probability vector \(a_e^M/w_e\) will be its
+response. The mass of the unassigned residual at vertex \(v\) after
+\(n\) children is \(r_v2^{-n}\). Consequently for every \(M,i\),
+\[
+  \sum_{e\ni v}a_e^M(i)=p_{\rho_v}^M(i),
+  \qquad \sum_{e\ni v}w_e=1.
+\]
+At a nonroot vertex the sums include its incoming edge, whose allocation
+was subtracted when that vertex was formed.
+
+Let \(E\) be the countable set of edges, with its discrete sigma algebra,
+and put \(\Lambda=U(d)\times E\) with the product Borel sigma algebra.
+For each \((U,v)\) assign to the state \(U\rho_vU^*\) the preparation
+measure
+\[
+  \mu_{U,v}=\sum_{e\ni v}w_e\delta_{(U,e)}.
+\]
+Take \(\Delta_\rho\) to be the collection of all these measures whose
+state label is \(\rho\). Every pure state appears, by transitivity of the
+unitary group on rays. Set
+\[
+  \xi_M(i\mid U,e)=a_e^{\,U^*MU}(i)/w_e,
+  \qquad U^*MU=(U^*M_1U,\ldots,U^*M_kU).
+\]
+At fixed outcome count every edge allocation is continuous as a function
+of the measurement operators. It is computed by finitely many traces,
+minima, subtractions, and divisions by denominators bounded below by the
+corresponding positive edge weights. Thus for fixed \(M,i,e\) the
+response is continuous in \(U\) and for fixed \(M,i\) it is product
+Borel measurable. Summing over edges incident with \(v\) reproduces
+\(p_{\rho_v}^{U^*MU}(i)=p_{U\rho_vU^*}^M(i)\).
+
+Finally, the only preparations charging \((U,e)\) are those with the
+two endpoints of \(e\) in the \(U\)-copy. They correspond to distinct
+pure states, since labels within the tree are distinct. Every
+preparation is concentrated on countably many such points. An event
+of positive preparation probability therefore contains a point also
+charged by a preparation of a different state.
+\end{proof}
+
+\paragraph{A qutrit example.}
+In the coordinate basis let the root ray be \(e_1\), and label its first
+child with \((\sqrt{3}/2)e_1+(1/2)e_2\). The trace distance is \(1/2\),
+the edge weight is \(1/2\), and the coordinate-basis Born vectors are
+\((1,0,0)\) and \((3/4,1/4,0)\). The common allocation is
+\((1/2,0,0)\). The root keeps residual \((1/2,0,0)\) and the child
+starts with residual \((1/4,1/4,0)\). The same edge retains its weight
+across all measurements, while Lemma~\ref{lem:split} supplies the response
+for each measurement.
+
+\section{Extensions and a limit}
+
+\begin{theorem}\label{thm:general}
+On any separable complex Hilbert space \(\HH\) of dimension at least two,
+Theorem~\ref{thm:finite} extends to POVMs on arbitrary measurable outcome
+spaces. For each such POVM the response is a probability kernel from a
+standard Borel ontic space to its outcome space.
+\end{theorem}
+
+\begin{proof}
+For a POVM \(M\) on an outcome space \((X,\mathcal A)\), let
+\(P_\rho^M(A)=\tr(\rho M(A))\). For any finite measurable partition
+\((A_j)\) of \(X\), with \(B=\rho-\sigma\),
+\[
+  \sum_j |\tr(BM(A_j))|
+  \leq \sum_j\tr(|B|M(A_j))=\lVert B\rVert_1 .
+\]
+Taking the supremum over such partitions shows
+\(\lVert P_\rho^M-P_\sigma^M\rVert_\var\leq
+\lVert\rho-\sigma\rVert_1\), where the variation norm is the total
+mass of the variation measure. For a positive residual measure
+\(R\leq P_\rho^M\) of mass \(2w\), take the greatest common submeasure
+\[
+  C=R\wedge P_\sigma^M
+    =\tfrac12\bigl(R+P_\sigma^M-|R-P_\sigma^M|\bigr).
+\]
+For two finite positive measures this expression is the minimum of their
+densities with respect to their sum. The mass lost from \(R\) is
+\((R-P_\sigma^M)^+(X)\), bounded by
+\((P_\rho^M-P_\sigma^M)^+(X)\leq D(\rho,\sigma)\).
+Thus \(C(X)\geq w\) when \(D(\rho,\sigma)\leq w\), and
+\(wC/C(X)\) replaces the vector \(a^M\). Apply the same tree recursion.
+The residual masses converge to zero, so the Born equality holds for every
+outcome event.
+
+Use the strong operator topology on \(U(\HH)\). This group is Polish.
+For clarity, take a countable orthonormal basis \((b_j)\) and map
+\(U\) to \(((Ub_j)_j,(U^*b_j)_j)\) in a countable product of copies
+of \(\HH\). Its image is closed, since coordinatewise limits give
+strong limits of the unitaries and their adjoints, which are isometries
+and mutual inverses. The induced topology is the strong topology on
+the group, since strong convergence of unitaries to a unitary \(U\)
+implies strong convergence of the adjoints, by
+\(\lVert U_n^*x-U^*x\rVert=\lVert x-U_nU^*x\rVert\).
+The product with the discrete countable edge set is therefore standard
+Borel.
+
+For a fixed tree ray, \(U\mapsto U\rho U^*\) is trace-norm continuous in
+that topology. For a fixed \(M\) the corresponding Born measure is
+variation-norm continuous by the partition estimate. The meet construction
+is continuous in variation norm, using
+\(\lVert |\nu|-|\eta|\rVert_\var\leq\lVert\nu-\eta\rVert_\var\) for
+finite signed measures \(\nu,\eta\). This inequality follows by taking
+densities with respect to \(|\nu|+|\eta|\) and using the scalar
+absolute-value inequality. Since the normalizing masses are bounded
+below by their positive edge weights, each allocated measure varies
+continuously in variation norm. In particular its evaluation at each
+\(A\in\mathcal A\) is Borel measurable in \(U\), as required for
+the rotated response to be a probability kernel. The argument concerning
+shared atoms is unchanged.
+\end{proof}
+
+\begin{proposition}\label{prop:single}
+In ZFC, there is also a finite-dimensional model with the conclusions
+of Theorem~\ref{thm:finite} concerning shared points and with exactly
+one preparation measure per pure ray, using a power-set sigma algebra
+for its ontic space.
+\end{proposition}
+
+\begin{proof}
+Well-order the pure rays in order type \(\mathfrak c\), the initial
+ordinal of the cardinality of the continuum. At each stage
+\(\alpha<\mathfrak c\), take the least unused ray as a root and build a
+whole countable tree with new ray labels. Earlier trees have used at most
+\(\max(|\alpha|,\aleph_0)<\mathfrak c\) rays. Every open
+trace-distance neighborhood of a ray has cardinality \(\mathfrak c\),
+so every child can be chosen. By taking the least unused ray at each
+stage we exhaust the well-order. Take the disjoint union of all tree
+edges with the power-set sigma algebra. Each vertex gives one probability
+measure on its incident edges, and the same allocations give the Born
+rule. Every edge is shared by its two endpoints. The claim concerns
+representations of pure states. It places no condition on decompositions
+of mixed states.
+\end{proof}
+
+\begin{proposition}\label{prop:update}
+For \(d\geq 3\), the model of Theorem~\ref{thm:finite} does not admit
+outcome-conditioned Markov updates for all projective measurements that
+yield the corresponding L\"uders post-measurement states.
+\end{proposition}
+
+\begin{proof}
+Use the root and its first child with unit vectors \(x,y\) phased so
+that \(c=\langle x,y\rangle\) is real and positive. Their rays are
+distinct and have trace distance at most \(1/2\), so \(0<c<1\).
+Set \(u=(x+y)/\sqrt{2+2c}\), choose a unit vector \(z\) orthogonal
+to both \(x\) and \(y\), and let
+\[
+  n=\sqrt{\frac{2c}{1+c}}\,u+\sqrt{\frac{1-c}{1+c}}\,z .
+\]
+The vector \(n\) is a unit vector satisfying
+\(\langle x,n\rangle=\langle y,n\rangle=\sqrt c\). Let
+\(Q\) be the rank-two projection onto the orthogonal complement of
+\(n\) in \(\operatorname{span}\{x,y,z\}\). Then
+\(\langle x,Qy\rangle=0\), and each of \(Qx,Qy\) has squared norm
+\(1-c>0\). The two post-measurement rays for the outcome \(Q\)
+are orthogonal.
+
+For the measurement \((Q,I-Q)\), the two input Born distributions
+are both \((1-c,c)\). At the root's first edge the residual is the
+entire root Born distribution, so the shared response equals
+\((1-c,c)\) by Lemma~\ref{lem:split}. In particular the outcome
+\(Q\) has positive probability at the shared atom. An update kernel
+at that atom conditioned on \(Q\) would put a nonzero common
+submeasure into preparations of both post-measurement rays.
+The projective test that perfectly distinguishes those orthogonal
+rays forces their preparation measures to be mutually singular.
+This is an instance of the obstruction in
+\cite[Theorem~1]{ruebeck2020}.
+\end{proof}
+
+\paragraph{Verification status.}
+The proofs are analytic. The companion calculations check examples of the
+allocation. Lean 4.30 checks nine supporting statements, including the
+finite-outcome allocation, residual decay and atomic event argument.
+The operator bounds and the construction of the quantum model and its
+measurable kernels are proved here. Codex developed the construction and
+prepared the research artifacts. Claude Opus 5.5 independently reviewed the
+proof and proposed the one-measure-per-ray variant. Expert peer review and
+verification against the official Commons Lean statement remain pending.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+
+\end{document}

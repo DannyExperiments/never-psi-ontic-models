@@ -1,0 +1,42 @@
+# Version 1.0.0 draft manifest
+
+This private package is an unpublished preview. Run the commands in [REPRODUCIBILITY.md](REPRODUCIBILITY.md) after unpacking the evidence ZIP. The SHA-256 ledger covers the files below and this manifest. The separately listed evidence ZIP and its own checksum are distributed with the repository.
+
+- `.github/workflows/lean.yml`
+- `.github/workflows/pdf.yml`
+- `.github/workflows/verify.yml`
+- `.gitignore`
+- `AI_DISCLOSURE.md`
+- `CITATION.cff`
+- `CLAIMS_EVIDENCE_MATRIX.md`
+- `CONTRIBUTING.md`
+- `LICENSE_STATUS.md`
+- `PROVENANCE.md`
+- `README.md`
+- `REPRODUCIBILITY.md`
+- `SECURITY.md`
+- `STATUS.md`
+- `audits/README.md`
+- `audits/public_safe_reports/LITERATURE_PRIORITY_AUDIT.md`
+- `audits/public_safe_reports/MATHEMATICAL_AUDIT.md`
+- `formalization/AXIOMS.txt`
+- `formalization/Allocation.lean`
+- `formalization/README.md`
+- `formalization/lean-toolchain`
+- `formalization/verify.sh`
+- `paper/BUILD.md`
+- `paper/manuscript.pdf`
+- `paper/manuscript.tex`
+- `paper/references.bib`
+- `proof/PROBLEM_AND_PROOF.md`
+- `release/DOI_DEPOSIT.md`
+- `release/RELEASE_NOTES.md`
+- `scripts/verify_repository.py`
+- `verification/README.md`
+- `verification/logs/exact.txt`
+- `verification/src/check_allocation.py`
+- `visualization/README.md`
+- `visualization/index.html`
+- `visualization/render_gif.py`
+- `visualization/shared-edge-explorer.zip`
+- `visualization/shared-edge-tree.gif`

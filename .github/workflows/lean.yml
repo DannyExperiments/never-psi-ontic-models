@@ -1,0 +1,19 @@
+name: Lean supporting theorems
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check-lean:
+    name: Check probability and atomic overlap lemmas
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install Elan on the runner
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends elan
+      - name: Replay the pinned Lean check
+        working-directory: formalization
+        run: |
+          elan toolchain install "$(cat lean-toolchain)"
+          ./verify.sh

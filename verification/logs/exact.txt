@@ -1,0 +1,1 @@
+Exact arithmetic passed: 600 qutrit projective measurements, 4800 shared-edge allocations.
