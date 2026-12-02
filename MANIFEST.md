@@ -2,6 +2,11 @@
 
 This private package is an unpublished preview. Run the commands in [REPRODUCIBILITY.md](REPRODUCIBILITY.md) after unpacking the evidence ZIP. The SHA-256 ledger covers the files below and this manifest. The separately listed evidence ZIP and its own checksum are distributed with the repository.
 
+- `.github/badges/diagnostic.svg`
+- `.github/badges/doi.svg`
+- `.github/badges/lean.svg`
+- `.github/badges/pdf.svg`
+- `.github/badges/repository.svg`
 - `.github/workflows/lean.yml`
 - `.github/workflows/pdf.yml`
 - `.github/workflows/verify.yml`

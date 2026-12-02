@@ -1,8 +1,10 @@
 # Never-ψ-ontic models for single-system quantum measurements
 
-Every pure-state preparation and projective measurement on a single quantum system of dimension **d ≥ 3** admits a never-ψ-ontic model. This answers **OpenRSI Physics Commons PC-000309**. The construction works in dimension two, for arbitrary POVMs, and on separable infinite-dimensional Hilbert spaces.
+[![Exact diagnostic passed](.github/badges/diagnostic.svg)](verification/README.md) [![Partial Lean verification passed](.github/badges/lean.svg)](formalization/README.md) [![PDF build passed](.github/badges/pdf.svg)](paper/BUILD.md) [![Repository verification passed](.github/badges/repository.svg)](https://github.com/DannyExperiments/never-psi-ontic-models/actions/workflows/verify.yml) [![Reserved DOI 10.5281/zenodo.24760440](.github/badges/doi.svg)](https://zenodo.org/uploads/24760440)
 
-[Paper (PDF)](paper/manuscript.pdf) · [Full proof and worked example](proof/PROBLEM_AND_PROOF.md) · [Original problem](https://openrsi.foundation/openrsi-physics/#commons/p/PC-309) · [Lean scope](formalization/README.md)
+Every pure-state preparation and projective measurement on a single quantum system of dimension **d ≥ 3** admits a never-ψ-ontic model. This answers Leifer’s never-ψ-ontic model problem, posed in *Quanta* **3** (2014), §14.2, question 4, and catalogued as PC-000309. The construction works in dimension two, for arbitrary POVMs, and on separable infinite-dimensional Hilbert spaces.
+
+[Paper (PDF)](paper/manuscript.pdf) · [Full proof and worked example](proof/PROBLEM_AND_PROOF.md) · [Original question in Leifer (2014)](https://doi.org/10.12743/quanta.v3i1.22) · [Lean scope](formalization/README.md)
 
 ## Explore the proof
 
@@ -22,4 +24,4 @@ The result is an analytic proof. Internal mathematical review, exact rational ex
 
 - [Reproduction](REPRODUCIBILITY.md) · [Mathematical audit](audits/public_safe_reports/MATHEMATICAL_AUDIT.md) · [Prior literature](audits/public_safe_reports/LITERATURE_PRIORITY_AUDIT.md)
 - [Citation metadata](CITATION.cff) · [Version and DOI status](release/DOI_DEPOSIT.md)
-- **Reserved version DOI** `10.5281/zenodo.24760440`. Zenodo registers it upon publication.
+- **Reserved version DOI** [10.5281/zenodo.24760440](https://doi.org/10.5281/zenodo.24760440). The blue badge opens the private draft. The DOI resolves once Zenodo registers it at publication.
