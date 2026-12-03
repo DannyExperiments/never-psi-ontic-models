@@ -1,0 +1,25 @@
+Physics Commons PC-309 (PC-000309): checker output for this submission
+=====================================================================
+
+Official checking program: NOT RUN.
+  PC-309 is listed with verification "lean" (checker: "Lean statement"). The checking program and the
+  formal Lean statement are distributed in the gated Hugging Face dataset
+  OpenPhysics-Bench/physics-commons-tasks (tasks/PC-000309/). The submitter has not accessed that dataset.
+  No submission/Solution.lean against the official formal statement is included. The submission is offered
+  for review of the written proof (paper/manuscript.pdf, proof/PROBLEM_AND_PROOF.md). A Lean solution may
+  be added later and rechecked.
+
+Repository checks re-run for this submission (2026-12-03, Python 3, no network):
+  $ python3 -I scripts/verify_repository.py
+  Verified 44 checksums and 2 ZIP archives.
+  $ python3 -I verification/src/check_allocation.py
+  Exact arithmetic passed: 600 qutrit projective measurements, 4800 shared-edge allocations.
+
+Repository Lean checks (recorded in formalization/AXIOMS.txt; not re-run for this submission):
+  Lean 4.30.0, core library only, formalization/Allocation.lean, 9 theorems, no sorry.
+  Axioms used by every theorem: propext, Classical.choice, Quot.sound.
+  Scope: the finite probability allocation, residual decay and the shared-atom argument. The Born/trace-distance
+  bound, the infinite tree, the Borel preparation measures and response kernels, and equivalence to the official
+  Commons statement are proved in the manuscript and are outside the Lean scope (see formalization/README.md).
+
+CI: GitHub Actions "Repository verification" succeeded on commits 119b265, 62420f4, 7841907 and 13effed (2026-12-02).

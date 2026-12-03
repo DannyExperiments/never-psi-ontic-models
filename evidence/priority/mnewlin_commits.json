@@ -1,0 +1,80 @@
+[
+  {
+    "sha": "4568a3f6fce3a34d776c0d8626090060fe92506e",
+    "node_id": "C_kwDOWEou39oAKDQ1NjhhM2Y2ZmNlM2EzNGQ3NzZjMGQ4NjI2MDkwMDYwZmU5MjUwNmU",
+    "commit": {
+      "author": {
+        "name": "Mike N",
+        "email": "mnewlin@gmail.com",
+        "date": "2026-12-02T20:20:55Z"
+      },
+      "committer": {
+        "name": "Mike N",
+        "email": "mnewlin@gmail.com",
+        "date": "2026-12-02T20:20:55Z"
+      },
+      "message": "PC-309 complete affirmative solution, Lean 4 lemmas, and mpmath/LP verification",
+      "tree": {
+        "sha": "885f3b00682f17443cfaff74cd9fe886f89799ad",
+        "url": "https://api.github.com/repos/mnewlin/physics-commons-pc309/git/trees/885f3b00682f17443cfaff74cd9fe886f89799ad"
+      },
+      "url": "https://api.github.com/repos/mnewlin/physics-commons-pc309/git/commits/4568a3f6fce3a34d776c0d8626090060fe92506e",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/mnewlin/physics-commons-pc309/commits/4568a3f6fce3a34d776c0d8626090060fe92506e",
+    "html_url": "https://github.com/mnewlin/physics-commons-pc309/commit/4568a3f6fce3a34d776c0d8626090060fe92506e",
+    "comments_url": "https://api.github.com/repos/mnewlin/physics-commons-pc309/commits/4568a3f6fce3a34d776c0d8626090060fe92506e/comments",
+    "author": {
+      "login": "mnewlin",
+      "id": 3407611,
+      "node_id": "MDQ6VXNlcjM0MDc2MTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3407611?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/mnewlin",
+      "html_url": "https://github.com/mnewlin",
+      "followers_url": "https://api.github.com/users/mnewlin/followers",
+      "following_url": "https://api.github.com/users/mnewlin/following{/other_user}",
+      "gists_url": "https://api.github.com/users/mnewlin/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/mnewlin/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/mnewlin/subscriptions",
+      "organizations_url": "https://api.github.com/users/mnewlin/orgs",
+      "repos_url": "https://api.github.com/users/mnewlin/repos",
+      "events_url": "https://api.github.com/users/mnewlin/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/mnewlin/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "mnewlin",
+      "id": 3407611,
+      "node_id": "MDQ6VXNlcjM0MDc2MTE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3407611?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/mnewlin",
+      "html_url": "https://github.com/mnewlin",
+      "followers_url": "https://api.github.com/users/mnewlin/followers",
+      "following_url": "https://api.github.com/users/mnewlin/following{/other_user}",
+      "gists_url": "https://api.github.com/users/mnewlin/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/mnewlin/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/mnewlin/subscriptions",
+      "organizations_url": "https://api.github.com/users/mnewlin/orgs",
+      "repos_url": "https://api.github.com/users/mnewlin/repos",
+      "events_url": "https://api.github.com/users/mnewlin/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/mnewlin/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+
+    ]
+  }
+]
